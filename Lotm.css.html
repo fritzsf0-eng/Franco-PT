@@ -1,0 +1,99 @@
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+  background-color: #15317E;
+  width: 100%;
+  padding: 100px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 100%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: #0E87CC;
+  padding: 30px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 100px;
+  width: 100%;
+  background-color: #1974D2;
+  height: 30px; /* only for demonstration, should be removed */
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the footer */
+footer {
+  background-color: #15317E;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+<header>
+  <h2>Novels</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="ORV.css.html#">Omniscient Readers Viewpoint</a></li>
+      <li><a href="RI.css.html#">Reverse Insanity</a></li>
+      <li><a href="Lotm.css.html#">Lord of the Mysteries</a></li>
+      <li><a href="RMHS.css.html#">The Return of the Mount Hua Sect</a></li>
+      <li><a href="TLNB.css.html#">The Legend of the Northern Blade</a></li>
+      <li><a href="TGED.css.html#">The greatest estate developer</a></li>
+      <li><a href="ARTC.css.html#">A regressors tale of cultivation</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h1>Lord of the Mysteries</h1>
+    <p>Lord of Mysteries is a popular Chinese dark fantasy web novel, set in a Victorian-era world with steampunk, Lovecraftian horror, and esoteric mysticism, following Zhou Mingrui as he transmigrates into Klein Moretti, a student who gains powers through a complex magic system called Beyonder Pathways to uncover secrets and navigate dangerous occult forces.</p>
+    <p>The story blends detective work, political intrigue, and cosmic horror as the protagonist joins the Tarot Club and struggles to return home while managing his new identity and terrifying abilities.</p>
+  </section>
+
+<footer>
+  <p>Footer</p>
+</footer>
+
+</body>
+</html>
